@@ -10,21 +10,24 @@
 }
 
 * { box-sizing: border-box; }
-html, body { width: 100%; min-width: 320px; height: 100%; min-height: 100%; margin: 0; overflow: hidden; }
-body { background: radial-gradient(ellipse at 50% 10%, #163340 0%, #071922 62%, #040d13 100%); }
+html, body { width: 100%; min-width: 0; height: 100%; min-height: 100%; margin: 0; overflow: hidden; }
+html { overscroll-behavior: none; }
+body { background: radial-gradient(ellipse at 50% 10%, #163340 0%, #071922 62%, #040d13 100%); overscroll-behavior: none; }
 button { font: inherit; }
 
-.stage { height: 100vh; height: 100dvh; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; overflow: hidden; padding: 10px; }
+.stage { width: var(--app-viewport-width, 100vw); height: var(--app-viewport-height, 100dvh); min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; overflow: hidden; padding: max(8px, env(safe-area-inset-top, 0px)) max(8px, env(safe-area-inset-right, 0px)) max(8px, env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); }
 .game-shell {
   position: relative;
-  width: min(100%, calc(177.77dvh - 104px));
+  width: min(100%, var(--game-max-width, calc(177.7778dvh - 80px)));
   aspect-ratio: 16 / 9;
+  container-type: inline-size;
+  container-name: tide-game;
   flex: 0 0 auto;
   overflow: hidden;
   background: #081820;
   box-shadow: 0 28px 100px #0009, 0 0 0 1px #93d6d522;
 }
-#unityCanvas { display: block; width: 100%; height: 100%; background: #06151d; outline: 0; }
+#unityCanvas { display: block; width: 100%; height: 100%; background: #06151d; outline: 0; touch-action: none; }
 
 .intro { position: absolute; inset: 0; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: #0a202b url("./assets/hq.png") center / cover no-repeat; }
 .intro[hidden] { display: none; }
@@ -37,6 +40,7 @@ h1 { margin: clamp(18px, 2.5vw, 38px) 0 0; color: #f4faf6; font-weight: 760; fon
 .chapter-mark { color: var(--mint); font: 700 clamp(13px, 1.25vw, 17px)/1 "Segoe UI", sans-serif; letter-spacing: .08em; }
 .chapter i { width: clamp(36px, 6vw, 82px); height: 1px; margin-left: 3px; background: linear-gradient(90deg, var(--mint), #88f4df00); }
 .intro-copy { margin: clamp(26px, 3.8vw, 52px) 0 0; color: #c4d8d6; font-size: clamp(13px, 1.25vw, 17px); letter-spacing: .06em; }
+.orientation-hint { display: none; }
 .start-button { display: flex; align-items: center; justify-content: space-between; gap: 34px; min-width: clamp(178px, 20vw, 278px); margin-top: clamp(18px, 2.2vw, 30px); padding: clamp(12px, 1.25vw, 17px) 18px clamp(12px, 1.25vw, 17px) 24px; color: #eafffa; background: linear-gradient(110deg, #0c303aee, #0b2633f2); border: 1px solid #90f5e799; border-left: 4px solid var(--mint); clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%); text-align: left; cursor: pointer; transition: background .18s, transform .18s, color .18s; }
 .start-button span { font-weight: 700; font-size: clamp(14px, 1.28vw, 18px); letter-spacing: .14em; }
 .start-button b { color: var(--mint); font-size: 21px; font-weight: 500; }
@@ -55,17 +59,75 @@ h1 { margin: clamp(18px, 2.5vw, 38px) 0 0; color: #f4faf6; font-weight: 760; fon
 .quiet-button { min-height: 34px; padding: 5px 13px; color: #cfdfdc; background: transparent; border: 1px solid #7ab4ad70; cursor: pointer; }
 .quiet-button:hover, .quiet-button:focus-visible { color: #fff; border-color: var(--mint); outline: 0; }
 .quiet-button[hidden] { display: none; }
-.game-tools { width: min(100%, calc(177.77dvh - 104px)); height: 28px; flex: 0 0 28px; display: flex; justify-content: flex-end; }
+.game-tools { width: min(100%, var(--game-max-width, calc(177.7778dvh - 80px))); height: 34px; flex: 0 0 34px; display: flex; align-items: center; justify-content: flex-end; }
 .game-tools[hidden] { display: none; }
 .game-tools .quiet-button { color: #e2f4f0; background: #061923b8; backdrop-filter: blur(8px); }
-.stage:fullscreen { height: 100vh; height: 100dvh; gap: 0; padding: 0; }
-.stage:fullscreen .game-shell { width: min(100vw, 177.7778vh); height: auto; aspect-ratio: 16 / 9; }
-.stage:fullscreen #unityCanvas { width: 100%; height: 100%; }
+.stage:fullscreen { gap: 4px; }
 .stage:fullscreen .game-tools { display: none; }
+.stage:fullscreen.fullscreen-tools .game-tools { display: flex; }
+.stage.tools-on-side .game-tools { position: absolute; top: 50%; right: max(8px, env(safe-area-inset-right, 0px)); width: auto; height: auto; flex: 0 0 auto; transform: translateY(-50%); z-index: 2; }
+.stage.tools-on-side .game-tools .quiet-button { min-height: 32px; padding: 4px 9px; font-size: 12px; }
 
 @media (max-width: 680px) {
-  .stage { padding: 10px; }
-  .game-shell, .game-tools { width: min(100%, calc(177.77dvh - 104px)); max-width: none; }
-  .intro-content { width: 74%; padding: 7vw; }
+  .intro-content { width: 88%; padding: 4vw; }
   .intro-shade { background: linear-gradient(90deg, #061b27f2, #061b27c4 70%, #071b2780), linear-gradient(0deg, #061b27b5, transparent 60%); }
+}
+
+@media (orientation: portrait) and (max-width: 680px) {
+  .orientation-hint { display: inline; }
+  .intro-content { width: 94%; padding: 9px 12px; }
+  .eyebrow { font-size: 7px; letter-spacing: .16em; }
+  h1 { margin-top: 5px; font-size: clamp(24px, 7vw, 30px); line-height: 1.05; }
+  .chapter { gap: 7px; margin-top: 5px; font-size: 10px; }
+  .chapter-mark { font-size: 10px; }
+  .chapter i { width: 24px; }
+  .intro-copy { margin-top: 7px; font-size: 10px; line-height: 1.25; letter-spacing: .02em; }
+  .start-button { min-width: 142px; gap: 18px; margin-top: 8px; padding: 8px 12px 8px 15px; }
+  .start-button span { font-size: 12px; }
+  .start-button b { font-size: 16px; }
+  .intro-index { right: 10px; bottom: 8px; font-size: 7px; }
+  .loading-card { width: 92%; padding: 10px 12px; }
+  .loading-card strong { margin-top: 5px; font-size: 14px; }
+  #statusText { margin-top: 4px; min-height: 1.25em; font-size: 10px; }
+  .progress-track { height: 2px; margin-top: 8px; }
+  .loading-actions { margin-top: 7px; }
+  .loading-actions .quiet-button { min-height: 26px; padding: 3px 9px; font-size: 11px; }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .intro-content { width: 82%; padding: 12px; }
+  .eyebrow { font-size: 9px; letter-spacing: .16em; }
+  h1 { margin-top: 8px; font-size: clamp(26px, 6vw, 46px); line-height: 1.05; white-space: nowrap; }
+  .chapter { gap: 9px; margin-top: 7px; font-size: 12px; }
+  .chapter-mark { font-size: 11px; }
+  .chapter i { width: 30px; }
+  .intro-copy { margin-top: 8px; font-size: 11px; line-height: 1.2; }
+  .start-button { min-width: 0; min-height: 32px; gap: 18px; margin-top: 8px; padding: 7px 12px; }
+  .start-button span { font-size: 13px; }
+  .start-button b { font-size: 16px; }
+  .intro-index { right: 12px; bottom: 8px; font-size: 8px; }
+  .loading-card { width: min(88%, 480px); padding: 12px; }
+  .loading-card strong { margin-top: 7px; font-size: 16px; }
+  #statusText { margin-top: 5px; min-height: 1.25em; font-size: 11px; }
+  .progress-track { height: 2px; margin-top: 9px; }
+  .loading-actions { margin-top: 8px; }
+  .loading-actions .quiet-button { min-height: 28px; padding: 4px 10px; font-size: 12px; }
+}
+
+@container tide-game (max-width: 700px) {
+  .intro-content { padding: clamp(8px, 2cqw, 16px); }
+  .eyebrow { font-size: clamp(7px, 1.7cqw, 10px); }
+  h1 { margin-top: clamp(5px, 1.6cqw, 10px); font-size: clamp(26px, 8.2cqw, 46px); }
+  .chapter { margin-top: clamp(5px, 1.4cqw, 9px); font-size: clamp(10px, 2.6cqw, 14px); }
+  .chapter-mark { font-size: clamp(10px, 2.3cqw, 13px); }
+  .chapter i { width: clamp(24px, 6cqw, 48px); }
+  .intro-copy { margin-top: clamp(6px, 1.8cqw, 12px); font-size: clamp(10px, 2.4cqw, 14px); }
+  .start-button { gap: clamp(18px, 4cqw, 32px); margin-top: clamp(6px, 1.8cqw, 12px); padding: clamp(7px, 1.6cqw, 10px) clamp(12px, 2.2cqw, 18px); }
+  .start-button span { font-size: clamp(12px, 2.7cqw, 16px); }
+  .start-button b { font-size: clamp(15px, 3cqw, 19px); }
+  .loading-card { padding: clamp(10px, 2cqw, 16px); }
+  .loading-card strong { margin-top: clamp(5px, 1.5cqw, 9px); font-size: clamp(14px, 3.2cqw, 18px); }
+  #statusText { font-size: clamp(10px, 2.1cqw, 12px); }
+  .progress-track { margin-top: clamp(8px, 2cqw, 13px); }
+  .loading-actions { margin-top: clamp(7px, 1.8cqw, 11px); }
 }

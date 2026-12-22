@@ -1,27 +1,27 @@
 {
-  "loader": "TideWeb.loader.js",
-  "framework": "TideWeb.framework.js.unityweb",
-  "code": "TideWeb.wasm.unityweb",
+  "loader": "TideWeb.loader.js?v=261",
+  "framework": "TideWeb.framework.js.unityweb?v=261",
+  "code": "TideWeb.wasm.unityweb?v=261",
   "data": {
-    "size": 125586441,
+    "size": 125586376,
     "gzip": true,
     "parts": [
-      "./Build/chunks/TideWeb.data.unityweb.part-0000",
-      "./Build/chunks/TideWeb.data.unityweb.part-0001",
-      "./Build/chunks/TideWeb.data.unityweb.part-0002",
-      "./Build/chunks/TideWeb.data.unityweb.part-0003",
-      "./Build/chunks/TideWeb.data.unityweb.part-0004"
+      "./Build/chunks/TideWeb.data.unityweb.part-0000?v=261",
+      "./Build/chunks/TideWeb.data.unityweb.part-0001?v=261",
+      "./Build/chunks/TideWeb.data.unityweb.part-0002?v=261",
+      "./Build/chunks/TideWeb.data.unityweb.part-0003?v=261",
+      "./Build/chunks/TideWeb.data.unityweb.part-0004?v=261"
     ],
     "partSizes": [
       25165824,
       25165824,
       25165824,
       25165824,
-      24923145
+      24923080
     ],
-    "sha256": "f1e1cdc419c18a2dccc5d0940759312d3bd671ddc729f955631a8d0a177b0f13",
+    "sha256": "1bc66f9311dd3b712c6d4f0e14fa41011ea83b647cc703b8df16c51341c2154f",
     "sourceName": "TideWeb.data.unityweb"
   },
   "initialLoadMiB": 136,
-  "version": "1.0"
+  "version": "1.0.261"
 }
