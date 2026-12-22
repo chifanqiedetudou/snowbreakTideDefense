@@ -1,0 +1,27 @@
+{
+  "loader": "TideWeb.loader.js",
+  "framework": "TideWeb.framework.js.unityweb",
+  "code": "TideWeb.wasm.unityweb",
+  "data": {
+    "size": 125586441,
+    "gzip": true,
+    "parts": [
+      "./Build/chunks/TideWeb.data.unityweb.part-0000",
+      "./Build/chunks/TideWeb.data.unityweb.part-0001",
+      "./Build/chunks/TideWeb.data.unityweb.part-0002",
+      "./Build/chunks/TideWeb.data.unityweb.part-0003",
+      "./Build/chunks/TideWeb.data.unityweb.part-0004"
+    ],
+    "partSizes": [
+      25165824,
+      25165824,
+      25165824,
+      25165824,
+      24923145
+    ],
+    "sha256": "f1e1cdc419c18a2dccc5d0940759312d3bd671ddc729f955631a8d0a177b0f13",
+    "sourceName": "TideWeb.data.unityweb"
+  },
+  "initialLoadMiB": 136,
+  "version": "1.0"
+}

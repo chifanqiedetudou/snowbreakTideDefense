@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061b27">
+  <title>潮汐防线 · 第一章</title>
+  <link rel="stylesheet" href="./site.css">
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <main class="stage" aria-label="潮汐防线第一章">
+    <section class="game-shell" id="gameShell" aria-label="游戏画面">
+      <canvas id="unityCanvas" width="1600" height="900" tabindex="-1" aria-label="潮汐防线游戏画布"></canvas>
+      <div class="loading" id="loading" role="status" aria-live="polite" hidden>
+        <div class="loading-card">
+          <span class="eyebrow">TACTICAL LINK</span>
+          <strong id="statusTitle">正在建立战术链路</strong>
+          <span id="statusText">准备作战数据…</span>
+          <div class="progress-track" aria-label="载入进度"><i id="progressBar"></i></div>
+          <div class="loading-actions">
+            <button id="retryButton" class="quiet-button" type="button" hidden>重新连接</button>
+          </div>
+        </div>
+      </div>
+      <section class="intro" id="intro" aria-labelledby="gameTitle">
+        <div class="intro-shade"></div>
+        <div class="mint-cut" aria-hidden="true"></div>
+        <div class="intro-content">
+          <span class="eyebrow">SNOWBREAK · TACTICAL DEFENSE</span>
+          <h1 id="gameTitle">潮汐防线</h1>
+          <div class="chapter"><span class="chapter-mark">01</span><span>第一章</span><i></i></div>
+          <p class="intro-copy" id="introCopy">首次载入约 136 MB · 建议使用电脑浏览器</p>
+          <button id="startButton" class="start-button" type="button">
+            <span>开始作战</span><b aria-hidden="true">↗</b>
+          </button>
+        </div>
+        <span class="intro-index" aria-hidden="true">TIDE DEFENSE / 01</span>
+      </section>
+    </section>
+    <div class="game-tools" id="gameTools" hidden>
+      <button id="fullButton" class="quiet-button" type="button">全屏</button>
+    </div>
+  </main>
+</body>
+</html>
