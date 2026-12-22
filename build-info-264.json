@@ -1,0 +1,73 @@
+{
+  "loader": "TideWeb.264.loader.js",
+  "framework": "264-TideWeb.framework.js.unityweb",
+  "code": "264-TideWeb.wasm.unityweb",
+  "verified": {
+    "264-TideWeb.framework.js.unityweb": "53af1d2ae0ffa87da1a9024b90cbc58e0f31ecbb88ed7caabc19d58aa7899de3",
+    "264-TideWeb.wasm.unityweb": "489cc54e2d3358f416a54469dcce41a2b3f3a5f58836dbbc96430b3f043e2f14",
+    "StreamingAssets/264/acacia.bundle": "abb2bcb009253aed14f0c9c03c6bab0f9cf2501e74dc7fa899871f09e828f1b6",
+    "StreamingAssets/264/artillery.bundle": "b0b5a710cee0d2eb081a4602ab6b031b52a36d19ec4795fcf233457a2082e8ac",
+    "StreamingAssets/264/boss.bundle": "15bda2f061eb1955c1ceae623f35613644450b00c1aa499071f5645c97b85f05",
+    "StreamingAssets/264/cat.bundle": "0ff640ed04f5d3e0ae30352e3420de1b88effc8605c735c5b3b0f715f25a6c05",
+    "StreamingAssets/264/cn.bundle": "63e6d35a64d1349e3489b27f8e412ddfb5081ec48ca57a6716fcb52193c096e3",
+    "StreamingAssets/264/enya.bundle": "f7b421572b26d33f46b629f8db87b489e48604a3b826fc6eb4414142eb319366",
+    "StreamingAssets/264/express.bundle": "1c5108158d84b67535c6e394b68fdf67c4676b7dd7dddae47a76a391ba930617",
+    "StreamingAssets/264/fenny.bundle": "8ce52cfcb362fa415ff13095d16e8b351d68c9372edede422e9bcf9d4261ffba",
+    "StreamingAssets/264/futia.bundle": "33f9d74fd645cd362c72c46a79f76b098a595bdce15c2ac85bf19a93829b9d51",
+    "StreamingAssets/264/hammer.bundle": "1897cb865800d8481ac54ddfdf3199425478dfdf0dcc035f7eb51a50992e7c55",
+    "StreamingAssets/264/horn.bundle": "1cbb6116cf636f8b787527030d4424ba0032b637151f234e99110e64de93df06",
+    "StreamingAssets/264/map.bundle": "6cd1b43ca2d453242f7cb5261aeceebafda021060cfe59daae3b500d2b18398b",
+    "StreamingAssets/264/mech.bundle": "f1ca899ebf0724f89153ea647b9af3d7e3ffecf8753ba1588219fd498f387cd2",
+    "StreamingAssets/264/menu.bundle": "5640f1341445bed815634b52131580a49ebd51878310d13beff32e2580fcae36",
+    "StreamingAssets/264/racer.bundle": "b5267ecbdc2dd1d242b03bfb49779071fd58fc7521b8256f8f8ab1d795114d07",
+    "StreamingAssets/264/result01.bundle": "d8f626bfa9ba74b733ca68a15ca34c3ea508c4f2fa7e8bbe1b4401bc2ec8597a",
+    "StreamingAssets/264/result02.bundle": "530ffd800ca50008bd4112b6a8ae076b64e9937cd0532494879a051ca091a2f9",
+    "StreamingAssets/264/result03.bundle": "b76bb9f75564379a853518b75020b5b695289263b4731ea4d2e30cd53d658341",
+    "StreamingAssets/264/result04.bundle": "a067f16b4a230881251ef7636b0eb203a59b26f4e1d084a35ff9d4de8b27cbd7",
+    "StreamingAssets/264/result05.bundle": "74e2729d06355d8b51c4685e8c2cb1fe3f8902e19b646fb344d17a353d217c48",
+    "StreamingAssets/264/result06.bundle": "f96ddfecc09e511c116056a363055445ffad851ae2c475efef2c946bef03caf6",
+    "StreamingAssets/264/result07.bundle": "86016cd6d7ef5413c88d29b78cb3d8996e046316708a0215517dec1f0955fb7b",
+    "StreamingAssets/264/result08.bundle": "a384d3d3f74371c21627e0489b2649d3acc74713faac01f34deaaa113576eaec",
+    "StreamingAssets/264/result09.bundle": "87c52844e81ac624f5ec46effe70bd5f3df6a3c778ad6e57eb98e0e87c3f4e92",
+    "StreamingAssets/264/result11.bundle": "2731f11df3b832dfcbfe2b8a759f258f0f2851079a0757f0fdfa41f13196e642",
+    "StreamingAssets/264/result12.bundle": "d01697fcc1268f2154ff1cd50895ffd98a296929b0a93b09cb18ebeec0eb765f",
+    "StreamingAssets/264/reward.bundle": "dabd874dd83a3eff0161a7325778451dc06a5120dae3f42121b1ef6af46e37a6",
+    "StreamingAssets/264/road2.bundle": "eaa2c3d757cb9a216b27c94a7ea626a2235eb71dc469a65704cf470fb5881567",
+    "StreamingAssets/264/road3.bundle": "e13349ccb5b6088009bb759bc8d3e7aa016faf9489ae940e3772de5afb9d045d",
+    "StreamingAssets/264/siris.bundle": "839c15eb57715be2c39283e86918b4d545dded5e73c00acd165f67e3ff0db706",
+    "StreamingAssets/264/station.bundle": "5b6818c4d70904787b666aeb7d433c1b02c746e942cd4a5549876f5ebe152edc",
+    "StreamingAssets/264/stove.bundle": "d39ae1ec9f980e5018bdf7e112a2d9bc2933afef78dfe4d8fb742abe992b1783",
+    "StreamingAssets/264/vidya.bundle": "2dc399c0f909b0722394109c99b3c9e163eda2cb9d9e79a0d084fbadb6a47848",
+    "StreamingAssets/264/yao.bundle": "cd2310f9862eae3c74f43c9f225cc039ed5974393b925cfaf17e0aa06bde7195"
+  },
+  "data": {
+    "file": "TideWeb.data.unityweb",
+    "size": 29601769,
+    "gzip": false,
+    "parts": [
+      "./Build/chunks/TideWeb.data.part-0000-935793fcdb49cb68d487eaffe9e5f6e1e23a050c4d9fc781738dc817e4158e8d.bin",
+      "./Build/chunks/TideWeb.data.part-0001-77bd1b0cb291fb765241f992c4a3b8125c0adce48ae39497b5427e5ddcba1147.bin",
+      "./Build/chunks/TideWeb.data.part-0002-334258a2d2d208042b966cc037a84d4ac6e83fc23fd3f34effa2f2775f1b62b8.bin",
+      "./Build/chunks/TideWeb.data.part-0003-5f8e15268a5b062d16245c2cc7933e2e57a6fa121545704c42c48676686b0f55.bin",
+      "./Build/chunks/TideWeb.data.part-0004-da9fc9e23428a1e03108f216f33e157940879642d9aa5af80bf06fbf6a6ceeb1.bin"
+    ],
+    "partSizes": [
+      6291456,
+      6291456,
+      6291456,
+      6291456,
+      4435945
+    ],
+    "partHashes": [
+      "935793fcdb49cb68d487eaffe9e5f6e1e23a050c4d9fc781738dc817e4158e8d",
+      "77bd1b0cb291fb765241f992c4a3b8125c0adce48ae39497b5427e5ddcba1147",
+      "334258a2d2d208042b966cc037a84d4ac6e83fc23fd3f34effa2f2775f1b62b8",
+      "5f8e15268a5b062d16245c2cc7933e2e57a6fa121545704c42c48676686b0f55",
+      "da9fc9e23428a1e03108f216f33e157940879642d9aa5af80bf06fbf6a6ceeb1"
+    ],
+    "sha256": "f5e87ebfc28ce07bb334bb7ecefe3ea8156d54d43ad22ce5dab401971864997d",
+    "sourceName": "TideWeb.data.unityweb"
+  },
+  "initialLoadMiB": 42,
+  "version": "1.0.264"
+}
