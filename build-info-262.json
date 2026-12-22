@@ -1,0 +1,56 @@
+{
+  "loader": "TideWeb.262.loader.js",
+  "framework": "TideWeb.framework.js.unityweb?v=261",
+  "code": "TideWeb.wasm.unityweb?v=261",
+  "data": {
+    "file": "TideWeb.data.unityweb",
+    "size": 149006779,
+    "gzip": false,
+    "parts": [
+      "./Build/chunks/TideWeb.data.part-0000-cd7dc0cd8704c09e40b4b8a01be8385668f5a6cf5a744e8841f1e0b8de16bc7e.bin",
+      "./Build/chunks/TideWeb.data.part-0001-b4b9250501f5513aad83309579e081bd033ce7ed2fbdd2d383caaec9f65a1b3c.bin",
+      "./Build/chunks/TideWeb.data.part-0002-7fe7ad401838b54492bd98b629843f895d0b3c424c64aed1a237738596b79456.bin",
+      "./Build/chunks/TideWeb.data.part-0003-7f076b297f3786c9ae5b312953709102cceac6b7592fdbf7b36ccea76c750080.bin",
+      "./Build/chunks/TideWeb.data.part-0004-a595e6fce0a734c22b4c39796d351779ee0c0fde3748f2c8a1496401f532ce13.bin",
+      "./Build/chunks/TideWeb.data.part-0005-2c1528abcdb5e25602c0ba2802a421c0c142f31d002ec815aa037f3893b05534.bin",
+      "./Build/chunks/TideWeb.data.part-0006-7eadbfa6bbd0c7ee5d7d20a16a09018c6006c93f264a8a552d0628b4a0140ff9.bin",
+      "./Build/chunks/TideWeb.data.part-0007-781710aa365e91a8610ce7ff26fa7c9c19e169ebd9f8ffb2d3c6028f7f87863b.bin",
+      "./Build/chunks/TideWeb.data.part-0008-ad2f89aedab1ded6e9307d3ac884973be5210599269112f9936b92f29d1ca303.bin",
+      "./Build/chunks/TideWeb.data.part-0009-d2f13aa9aafe7e56bb6e010d087f8bdc69375c65c4e47fd4d0091c53b8334f4d.bin",
+      "./Build/chunks/TideWeb.data.part-0010-368b593eea73420ef3d1a121b268b6f079160302097eab7515636226e6ea90ae.bin",
+      "./Build/chunks/TideWeb.data.part-0011-b82538974b52618535d497427423936cf096cd8360e9c0ac9a9d6e9f403ba320.bin"
+    ],
+    "partSizes": [
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      12582912,
+      10594747
+    ],
+    "partHashes": [
+      "cd7dc0cd8704c09e40b4b8a01be8385668f5a6cf5a744e8841f1e0b8de16bc7e",
+      "b4b9250501f5513aad83309579e081bd033ce7ed2fbdd2d383caaec9f65a1b3c",
+      "7fe7ad401838b54492bd98b629843f895d0b3c424c64aed1a237738596b79456",
+      "7f076b297f3786c9ae5b312953709102cceac6b7592fdbf7b36ccea76c750080",
+      "a595e6fce0a734c22b4c39796d351779ee0c0fde3748f2c8a1496401f532ce13",
+      "2c1528abcdb5e25602c0ba2802a421c0c142f31d002ec815aa037f3893b05534",
+      "7eadbfa6bbd0c7ee5d7d20a16a09018c6006c93f264a8a552d0628b4a0140ff9",
+      "781710aa365e91a8610ce7ff26fa7c9c19e169ebd9f8ffb2d3c6028f7f87863b",
+      "ad2f89aedab1ded6e9307d3ac884973be5210599269112f9936b92f29d1ca303",
+      "d2f13aa9aafe7e56bb6e010d087f8bdc69375c65c4e47fd4d0091c53b8334f4d",
+      "368b593eea73420ef3d1a121b268b6f079160302097eab7515636226e6ea90ae",
+      "b82538974b52618535d497427423936cf096cd8360e9c0ac9a9d6e9f403ba320"
+    ],
+    "sha256": "d371776835dba37d55d17a00a40fe03843d4c4bf719d732123f08e20fb2e40f4",
+    "sourceName": "TideWeb.data.unityweb"
+  },
+  "initialLoadMiB": 159,
+  "version": "1.0.262"
+}
